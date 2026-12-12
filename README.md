@@ -20,6 +20,7 @@ Bem-vindo ao meu repositório central de inteligência. Este espaço é dedicado
 
 | Relatório | Tipo | Resumo |
 |---|---|---|
+| [CVE-2026-147577 (FortiManager)](./Reports/CVE-2026-147577-FortiManager/) | Vulnerabilidade crítica | Bypass de autenticação (CVSS 9.6 / 9.8) no Fortinet FortiManager e FortiAnalyzer, com exploração ativa e inclusão no catálogo CISA KEV. |
 | [CVE-2026-142748 (NemesIIS)](./Reports/CVE-2026-142748-NemesIIS/) | Vulnerabilidade crítica | RCE pré-autenticação (CVSS 9.8) em ASP.NET/IIS no .NET Framework, com exploração ativa e inclusão no catálogo CISA KEV. |
 | [STAC4749 - Spring Ring](./Reports/STAC4749-Spring-Ring/) | Campanha de ransomware | Vishing via Microsoft Teams, abuso de ferramentas de acesso remoto legítimas e implantação do Ransomware Chaos, sem exploração de CVEs. |
 
